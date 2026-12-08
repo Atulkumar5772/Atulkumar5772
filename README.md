@@ -234,6 +234,49 @@
 </tr>
 </table>
 
+<br>
+
+<!-- PROJECT 5: FLASH-SEAT -->
+<table width="100%">
+<tr>
+<td width="55%" align="left">
+
+### 🎟️ Flash-Seat
+> **High-Concurrency Zero-Overselling Inventory Engine & Live SQL Visualizer**
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL_8.0_InnoDB-00758F?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SKIP_LOCKED-10B981?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Live_SSE-F59E0B?style=flat-square"/>
+</p>
+
+<p>
+  🔒 <b>FOR UPDATE SKIP LOCKED</b> • 🛡️ <b>0.00% Oversell &amp; 0 Deadlocks</b> • 📊 <b>Window Analytics &amp; EXPLAIN</b>
+</p>
+
+<br>
+
+<p align="left">
+  <a href="https://github.com/Atulkumar5772/Flash-Seat" target="_blank">
+    <img src="https://img.shields.io/badge/📂_GITHUB_REPO-F59E0B?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Atulkumar5772/Flash-Seat#readme" target="_blank">
+    <img src="https://img.shields.io/badge/📖_SYSTEM_SPECS-0284C7?style=for-the-badge&logo=readme&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="45%" align="center">
+  <a href="https://github.com/Atulkumar5772/Flash-Seat" target="_blank">
+    <img src="https://raw.githubusercontent.com/Atulkumar5772/Flash-Seat/main/assets/flashseat-preview.svg" width="100%" alt="Flash-Seat Stadium Matrix & SQL Concurrency Preview" style="border-radius: 12px;"/>
+  </a>
+</td>
+</tr>
+</table>
+
 </div>
 
 ---
