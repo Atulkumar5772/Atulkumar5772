@@ -151,80 +151,105 @@ A single-page portfolio with a 3D WebGL hero, projects, experience, resume and c
 
 ## 📁 More Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Arrowt Puzzle</h3>
-      <p align="center">
-        <a href="https://play.google.com/store/apps/details?id=com.antigravity.tapcascade" target="_blank">
-          <img src="assets/arrowt-preview-1280x720.jpg" alt="Arrowt Puzzle preview: logo and gameplay screens" width="100%"/>
-        </a>
-      </p>
-      <p><b>Minimalist directional logic game for Android.</b> 1,500 offline levels across 15 sectors built with Kotlin & Jetpack Compose. <i>(Private source — public showcase hub)</i></p>
-      <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Android</code></p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.antigravity.tapcascade">Google Play</a> · <a href="https://github.com/Atulkumar5772/Arrowt-Puzzle">Showcase Repo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">CodeBridge</h3>
-      <p align="center">
-        <a href="https://github.com/Atulkumar5772/CodeBridge" target="_blank">
-          <img src="assets/codebridge-preview.svg" alt="CodeBridge preview" width="100%"/>
-        </a>
-      </p>
-      <p><b>LeetCode → GitHub solution sync extension.</b> Syncs accepted solutions, runtime/memory stats & problem READMEs directly to GitHub.</p>
-      <p><code>JavaScript</code> · <code>Chrome MV3</code> · <code>GitHub API</code></p>
-      <p><a href="https://github.com/Atulkumar5772/CodeBridge">Repository</a> · <a href="https://github.com/Atulkumar5772/CodeBridge/releases/latest">Latest Release (v1.0.0)</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Pulse-Stream</h3>
-      <p align="center">
-        <a href="https://github.com/Atulkumar5772/Pulse-Stream" target="_blank">
-          <img src="assets/pulse-stream-preview.svg" alt="Pulse-Stream preview" width="100%"/>
-        </a>
-      </p>
-      <p><b>Self-hosted 24/7 streaming studio.</b> Runs 24/7 YouTube and RTMP streams with playlist looping, multi-slots & one-command Docker deployment.</p>
-      <p><code>Node.js</code> · <code>Express</code> · <code>FFmpeg</code> · <code>Docker</code></p>
-      <p><a href="https://github.com/Atulkumar5772/Pulse-Stream">Repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Peer-Tunnel</h3>
-      <p align="center">
-        <a href="https://github.com/Atulkumar5772/Peer-Tunnel" target="_blank">
-          <img src="assets/peertunnel-preview.svg" alt="Peer-Tunnel architecture preview" width="100%"/>
-        </a>
-      </p>
-      <p><b>Encrypted browser-to-browser file transfer.</b> Direct WebRTC DataChannels transfer with end-to-end encryption and zero server byte storage.</p>
-      <p><code>JavaScript</code> · <code>WebRTC</code> · <code>AES-GCM</code></p>
-      <p><a href="https://github.com/Atulkumar5772/Peer-Tunnel">Repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">E-Voter-Registration-System</h3>
-      <p align="center">
-        <a href="https://atulkumar5772.github.io/E-Voter-Registration-System/" target="_blank">
-          <img src="assets/evoter-preview.jpg" alt="E-Voter-Registration-System preview" width="100%"/>
-        </a>
-      </p>
-      <p><b>Voter registration frontend with OTP verification.</b> Responsive UI with password recovery, dark mode & voter-slip download. <i>(Demo project)</i></p>
-      <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
-      <p><a href="https://atulkumar5772.github.io/E-Voter-Registration-System/">Live Demo</a> · <a href="https://github.com/Atulkumar5772/E-Voter-Registration-System">Repository</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Image Search App</h3>
-      <p align="center">
-        <a href="https://atulkumar5772.github.io/Image-Search-App/" target="_blank">
-          <img src="assets/imagesearch-preview-1280x720.png" alt="Image Search App preview" width="100%"/>
-        </a>
-      </p>
-      <p><b>Unsplash-powered image search with lightbox.</b> Fast media discovery via Unsplash REST API with lightbox viewer and 1-click download.</p>
-      <p><code>JavaScript</code> · <code>Unsplash API</code> · <code>CSS3</code></p>
-      <p><a href="https://atulkumar5772.github.io/Image-Search-App/">Live Demo</a> · <a href="https://github.com/Atulkumar5772/Image-Search-App">Repository</a></p>
-    </td>
-  </tr>
-</table>
+### Arrowt Puzzle
+> **Minimalist directional logic game for Android**
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.antigravity.tapcascade" target="_blank">
+    <img src="assets/arrowt-preview-1280x720.jpg" alt="Arrowt Puzzle preview: logo and gameplay screens" width="70%"/>
+  </a>
+</p>
+
+1,500 levels across 15 sectors, built with Kotlin and Jetpack Compose and playable fully offline. **Source code is private** — the repository is the public showcase, changelog and feedback hub.
+
+`Kotlin` · `Jetpack Compose` · `Android`
+
+[Google Play](https://play.google.com/store/apps/details?id=com.antigravity.tapcascade) · [Showcase Repository](https://github.com/Atulkumar5772/Arrowt-Puzzle)
+
+---
+
+### CodeBridge
+> **LeetCode → GitHub solution sync extension**
+
+<p align="center">
+  <a href="https://github.com/Atulkumar5772/CodeBridge" target="_blank">
+    <img src="assets/codebridge-preview.svg" alt="CodeBridge preview" width="70%"/>
+  </a>
+</p>
+
+Browser extension that syncs accepted LeetCode solutions — code, runtime/memory stats and a problem README — to GitHub without leaving the problem page.
+
+`JavaScript` · `Chrome MV3` · `GitHub API`
+
+[Repository](https://github.com/Atulkumar5772/CodeBridge) · [Latest Release (v1.0.0)](https://github.com/Atulkumar5772/CodeBridge/releases/latest)
+
+---
+
+### Pulse-Stream
+> **Self-hosted 24/7 streaming studio**
+
+<p align="center">
+  <a href="https://github.com/Atulkumar5772/Pulse-Stream" target="_blank">
+    <img src="assets/pulse-stream-preview.svg" alt="Pulse-Stream preview" width="70%"/>
+  </a>
+</p>
+
+Runs 24/7 YouTube and RTMP streams from your own machine with seamless playlist looping, multiple stream slots and one-command Docker deployment.
+
+`Node.js` · `Express` · `FFmpeg` · `Docker`
+
+[Repository](https://github.com/Atulkumar5772/Pulse-Stream)
+
+---
+
+### Peer-Tunnel
+> **Encrypted browser-to-browser file transfer**
+
+<p align="center">
+  <a href="https://github.com/Atulkumar5772/Peer-Tunnel" target="_blank">
+    <img src="assets/peertunnel-preview.svg" alt="Peer-Tunnel architecture preview" width="70%"/>
+  </a>
+</p>
+
+Transfers files directly between browsers over WebRTC DataChannels. Files are encrypted end-to-end and no file bytes are stored on the server.
+
+`JavaScript` · `WebRTC` · `AES-GCM`
+
+[Repository](https://github.com/Atulkumar5772/Peer-Tunnel)
+
+---
+
+### E-Voter-Registration-System
+> **Voter registration frontend with OTP verification**
+
+<p align="center">
+  <a href="https://atulkumar5772.github.io/E-Voter-Registration-System/" target="_blank">
+    <img src="assets/evoter-preview.jpg" alt="E-Voter-Registration-System preview" width="70%"/>
+  </a>
+</p>
+
+Responsive registration UI with OTP verification, password recovery, dark mode and voter-slip download. Frontend/demo project, not affiliated with any election authority.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Live Demo](https://atulkumar5772.github.io/E-Voter-Registration-System/) · [Repository](https://github.com/Atulkumar5772/E-Voter-Registration-System)
+
+---
+
+### Image Search App
+> **Unsplash-powered image search with lightbox**
+
+<p align="center">
+  <a href="https://atulkumar5772.github.io/Image-Search-App/" target="_blank">
+    <img src="assets/imagesearch-preview-1280x720.png" alt="Image Search App preview" width="70%"/>
+  </a>
+</p>
+
+Image search app powered by the Unsplash REST API, with a lightbox viewer and one-click download.
+
+`JavaScript` · `Unsplash API` · `CSS3`
+
+[Live Demo](https://atulkumar5772.github.io/Image-Search-App/) · [Repository](https://github.com/Atulkumar5772/Image-Search-App)
 
 ---
 
