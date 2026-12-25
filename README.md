@@ -34,26 +34,26 @@
 <table border="0">
   <tr>
     <td align="center" width="25%">
-      <b>☕ Core Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=java,cpp,c,js&perline=2" />
+      <b>☕ Languages</b><br><br>
+      <img src="https://skillicons.dev/icons?i=java,cpp,c,js,kotlin&perline=3" />
     </td>
     <td align="center" width="25%">
-      <b>🐧 Linux & Cloud</b><br><br>
-      <img src="https://skillicons.dev/icons?i=redhat,linux,bash&perline=3" />
+      <b>⚡ Backend & Infra</b><br><br>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,spring,mysql,docker&perline=3" />
+    </td>
+    <td align="center" width="25%">
+      <b>🌐 Frontend & 3D</b><br><br>
+      <img src="https://skillicons.dev/icons?i=react,threejs,tailwind,html,css,bootstrap&perline=3" />
+    </td>
+    <td align="center" width="25%">
+      <b>🐧 Linux, Cloud & Tools</b><br><br>
+      <img src="https://skillicons.dev/icons?i=redhat,linux,bash,git,github,vscode,idea,androidstudio&perline=4" />
       <br><br>
-      <a title="Salesforce"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" width="42" height="42" alt="Salesforce" /></a>
+      <a title="Salesforce"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" width="36" height="36" alt="Salesforce" /></a>
       &nbsp;&nbsp;
-      <a title="VMware"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Vmware.svg" width="42" height="42" alt="VMware" /></a>
-    </td>
-    <td align="center" width="25%">
-      <b>🌐 Web & Database</b><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,bootstrap,mysql&perline=2" />
-    </td>
-    <td align="center" width="25%">
-      <b>⚙️ IDEs & Tools</b><br><br>
-       <img src="https://skillicons.dev/icons?i=vscode,idea,androidstudio&perline=3" />
-      <br>
-      <a title="Dev-C++"><img src="https://www.freeiconspng.com/uploads/dev-c--logo-icon-32.png" width="48" height="48" alt="Dev-C++" style="border-radius: 10px; vertical-align: middle; margin-right: 4px;" /></a><img src="https://skillicons.dev/icons?i=git,github" style="vertical-align: middle;" />
+      <a title="VMware"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Vmware.svg" width="36" height="36" alt="VMware" /></a>
+      &nbsp;&nbsp;
+      <a title="Dev-C++"><img src="https://www.freeiconspng.com/uploads/dev-c--logo-icon-32.png" width="38" height="38" alt="Dev-C++" style="border-radius: 8px;" /></a>
     </td>
   </tr>
 </table>
@@ -64,220 +64,167 @@
 
 ## 🚀 Featured Project Showcase
 
-<div align="center">
+### Phoenix-Linux
+> **Self-healing file integrity daemon for Linux**
 
-<!-- PROJECT 1: PHOENIX-LINUX -->
-<table width="100%">
-<tr>
-<td width="55%" align="left">
-
-### 🔥 Phoenix-Linux
-> **Linux Kernel File Integrity Monitoring & Autonomous Self-Healing Daemon**
-
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux_Kernel-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Red_Hat_RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenSSL_SHA--256-38BDF8?style=flat-square&logo=openssl&logoColor=white"/>
-  <img src="https://img.shields.io/badge/systemd-daemon-success?style=flat-square&logo=systemd&logoColor=white"/>
-</p>
-
-<p>
-  ⚡ <b>Zero-Polling Kernel inotify</b> • 🔐 <b>Instant Tamper Detection</b> • 🛡️ <b>Autonomous Self-Healing in &lt; 1.2 ms</b>
-</p>
-
-<br>
-
-<p align="left">
+<p align="center">
   <a href="https://github.com/Atulkumar5772/Phoenix-Linux" target="_blank">
-    <img src="https://img.shields.io/badge/📂_GITHUB_REPO-EE0000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Atulkumar5772/Phoenix-Linux#readme" target="_blank">
-    <img src="https://img.shields.io/badge/📖_SYSTEM_SPECS-0A66C2?style=for-the-badge&logo=readme&logoColor=white"/>
+    <img src="assets/phoenix-preview-1280x720.png" alt="Phoenix-Linux preview: tamper detection, self-heal and audit" width="86%"/>
   </a>
 </p>
 
-</td>
-<td width="45%" align="center">
-  <a href="https://github.com/Atulkumar5772/Phoenix-Linux" target="_blank">
-    <img src="https://raw.githubusercontent.com/Atulkumar5772/Phoenix-Linux/main/assets/phoenix-preview.svg" width="100%" alt="Phoenix-Linux Kernel inotify Terminal Execution Preview" style="border-radius: 12px;"/>
-  </a>
-</td>
-</tr>
-</table>
+Watches protected directories with `inotify`, keeps an HMAC-SHA256 signed baseline and a SHA-256 snapshot vault, and restores modified, deleted or permission-changed files automatically.
 
-<!-- PROJECT 2: IMAGE SEARCH APP -->
-<table width="100%">
-<tr>
-<td width="55%" align="left">
+`C++17` · `Linux` · `inotify` · `openat2` · `OpenSSL` · `systemd`
 
-### 🖼️ Image Search App
-> **High-Performance Image Engine with Unsplash REST API**
+[Repository](https://github.com/Atulkumar5772/Phoenix-Linux) · [Latest Release (v2.2.0)](https://github.com/Atulkumar5772/Phoenix-Linux/releases/latest)
 
-<p>
-  <img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Unsplash_API-000000?style=flat-square&logo=unsplash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-</p>
+---
 
-<p>
-  ⚡ <b>Instant REST API Search</b> • 📱 <b>HD Lightbox Modal</b> • ⬇️ <b>One-Click Download</b>
-</p>
+### Garuda-Aero-GCS
+> **Drone ground control station with mission planning and airspace safety**
 
-<br>
-
-<p align="left">
-  <a href="https://atulkumar5772.github.io/Image-Search-App/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Atulkumar5772/Image-Search-App" target="_blank">
-    <img src="https://img.shields.io/badge/📂_GITHUB_REPO-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-</td>
-<td width="45%" align="center">
-  <a href="https://atulkumar5772.github.io/Image-Search-App/" target="_blank">
-    <img src="https://raw.githubusercontent.com/Atulkumar5772/Image-Search-App/main/assets/preview.png" width="100%" alt="Image Search App Preview" style="border-radius: 12px;"/>
-  </a>
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- PROJECT 3: GARUDA AERO GCS -->
-<table width="100%">
-<tr>
-<td width="55%" align="left">
-
-### 🚁 Garuda Aero GCS
-> **Autonomous Drone Mission Planning & Airspace Safety Platform (DGCA Compliant)**
-
-<p>
-  <img src="https://img.shields.io/badge/Java_17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL_8.0-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Leaflet.js-199900?style=flat-square&logo=leaflet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DGCA_Safety-E11D48?style=flat-square&logo=shield&logoColor=white"/>
-</p>
-
-<p>
-  🗺️ <b>Dynamic Waypoint Planner</b> • 🛡️ <b>Dual-Layer DGCA Geofence &amp; Auto-RTH</b> • ⚡ <b>1000ms Physics Telemetry Engine</b>
-</p>
-
-<br>
-
-<p align="left">
+<p align="center">
   <a href="https://github.com/Atulkumar5772/Garuda-Aero-GCS" target="_blank">
-    <img src="https://img.shields.io/badge/📂_GITHUB_REPO-10B981?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Atulkumar5772/Garuda-Aero-GCS#readme" target="_blank">
-    <img src="https://img.shields.io/badge/📖_FLIGHT_SPECS-0284C7?style=for-the-badge&logo=readme&logoColor=white"/>
+    <img src="assets/garuda-preview-1280x720.png" alt="Garuda-Aero-GCS preview" width="86%"/>
   </a>
 </p>
 
-</td>
-<td width="45%" align="center">
-  <a href="https://github.com/Atulkumar5772/Garuda-Aero-GCS" target="_blank">
-    <img src="https://raw.githubusercontent.com/Atulkumar5772/Garuda-Aero-GCS/main/assets/garuda-preview.svg" width="100%" alt="Garuda Aero GCS Telemetry HUD Preview" style="border-radius: 12px;"/>
-  </a>
-</td>
-</tr>
-</table>
+Waypoint mission planning, geofencing, a live telemetry engine and an airspace visualizer, built with a Java/Spring Boot backend and MySQL.
 
-<br>
+`Java` · `Spring Boot` · `MySQL` · `Leaflet`
 
-<!-- PROJECT 4: ZEROTRACE-VAULT -->
-<table width="100%">
-<tr>
-<td width="55%" align="left">
+[Repository](https://github.com/Atulkumar5772/Garuda-Aero-GCS)
 
-### 🛡️ ZeroTrace-Vault
-> **Zero-Knowledge Ephemeral Secret Sharing & Burn-on-Read Engine**
+---
 
-<p>
-  <img src="https://img.shields.io/badge/AES--GCM--256-0284C7?style=flat-square&logo=lock&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WebCrypto_API-10B981?style=flat-square&logo=shield&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RFC_3986_Anchor-8B5CF6?style=flat-square"/>
-</p>
+### ZeroTrace-Vault
+> **Zero-knowledge, burn-after-reading secret sharing**
 
-<p>
-  🔒 <b>Client-Side AES-256-GCM</b> • 🌐 <b>URL Hash Key Isolation</b> • 🔥 <b>Atomic Single-View Burn-on-Read</b>
-</p>
-
-<br>
-
-<p align="left">
-   <a href="https://zerotrace-vault.onrender.com" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-  </a>
-  &nbsp;&nbsp;
+<p align="center">
   <a href="https://github.com/Atulkumar5772/ZeroTrace-Vault" target="_blank">
-    <img src="https://img.shields.io/badge/📂_GITHUB_REPO-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="assets/zerotrace-preview-1280x720.png" alt="ZeroTrace-Vault preview" width="86%"/>
   </a>
-  &nbsp;&nbsp;
-
 </p>
 
-</td>
-<td width="45%" align="center">
-  <a href="https://github.com/Atulkumar5772/ZeroTrace-Vault" target="_blank">
-    <img src="https://raw.githubusercontent.com/Atulkumar5772/ZeroTrace-Vault/main/assets/zerotrace-preview.svg" width="100%" alt="ZeroTrace-Vault Cryptographic Lifecycle Architecture Preview" style="border-radius: 12px;"/>
-  </a>
-</td>
-</tr>
-</table>
+Secrets are encrypted client-side with AES-GCM-256 via WebCrypto. The decryption key stays in the URL fragment and never reaches the server, and each secret burns after one read.
 
-<br>
+`Node.js` · `Express` · `WebCrypto` · `AES-GCM-256`
 
-<!-- PROJECT 5: FLASH-SEAT -->
-<table width="100%">
-<tr>
-<td width="55%" align="left">
+[Repository](https://github.com/Atulkumar5772/ZeroTrace-Vault)
 
-### 🎟️ Flash-Seat
-> **High-Concurrency Zero-Overselling Inventory Engine & Live SQL Visualizer**
+---
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL_8.0_InnoDB-00758F?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SKIP_LOCKED-10B981?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Live_SSE-F59E0B?style=flat-square"/>
-</p>
+### Flash-Seat
+> **Zero-overselling seat booking under concurrent traffic**
 
-<p>
-  🔒 <b>FOR UPDATE SKIP LOCKED</b> • 🛡️ <b>0.00% Oversell &amp; 0 Deadlocks</b> • 📊 <b>Window Analytics &amp; EXPLAIN</b>
-</p>
-
-<br>
-
-<p align="left">
+<p align="center">
   <a href="https://github.com/Atulkumar5772/Flash-Seat" target="_blank">
-    <img src="https://img.shields.io/badge/📂_GITHUB_REPO-F59E0B?style=for-the-badge&logo=github&logoColor=black"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Atulkumar5772/Flash-Seat#readme" target="_blank">
-    <img src="https://img.shields.io/badge/📖_SYSTEM_SPECS-0284C7?style=for-the-badge&logo=readme&logoColor=white"/>
+    <img src="assets/flashseat-preview-1280x720.png" alt="Flash-Seat preview" width="86%"/>
   </a>
 </p>
 
-</td>
-<td width="45%" align="center">
-  <a href="https://github.com/Atulkumar5772/Flash-Seat" target="_blank">
-    <img src="https://raw.githubusercontent.com/Atulkumar5772/Flash-Seat/main/assets/flashseat-preview.svg" width="100%" alt="Flash-Seat Stadium Matrix & SQL Concurrency Preview" style="border-radius: 12px;"/>
-  </a>
-</td>
-</tr>
-</table>
+A seat-booking simulator that avoids overselling under concurrent load using MySQL 8 InnoDB row-level locks (`FOR UPDATE SKIP LOCKED`), with live SQL and booking telemetry streamed to the UI via SSE.
 
-</div>
+`Node.js` · `Express` · `MySQL 8` · `InnoDB` · `SSE`
+
+[Repository](https://github.com/Atulkumar5772/Flash-Seat)
+
+---
+
+### Portfolio
+> **Interactive 3D developer portfolio**
+
+<p align="center">
+  <a href="https://atulkumar5772.github.io/Portfolio/" target="_blank">
+    <img src="assets/portfolio-preview-1280x720.jpg" alt="Atul Kumar portfolio website preview" width="86%"/>
+  </a>
+</p>
+
+A single-page portfolio with a 3D WebGL hero, projects, experience, resume and contact sections. Built with React, Three.js and Tailwind CSS.
+
+`React` · `Three.js` · `WebGL` · `Tailwind CSS`
+
+[Live Site](https://atulkumar5772.github.io/Portfolio/) · [Repository](https://github.com/Atulkumar5772/Portfolio)
+
+---
+
+## 📁 More Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Arrowt Puzzle</h3>
+      <p align="center">
+        <a href="https://play.google.com/store/apps/details?id=com.antigravity.tapcascade" target="_blank">
+          <img src="assets/arrowt-preview-1280x720.jpg" alt="Arrowt Puzzle preview: logo and gameplay screens" width="100%"/>
+        </a>
+      </p>
+      <p><b>Minimalist directional logic game for Android.</b> 1,500 offline levels across 15 sectors built with Kotlin & Jetpack Compose. <i>(Private source — public showcase hub)</i></p>
+      <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Android</code></p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.antigravity.tapcascade">Google Play</a> · <a href="https://github.com/Atulkumar5772/Arrowt-Puzzle">Showcase Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">CodeBridge</h3>
+      <p align="center">
+        <a href="https://github.com/Atulkumar5772/CodeBridge" target="_blank">
+          <img src="assets/codebridge-preview.svg" alt="CodeBridge preview" width="100%"/>
+        </a>
+      </p>
+      <p><b>LeetCode → GitHub solution sync extension.</b> Syncs accepted solutions, runtime/memory stats & problem READMEs directly to GitHub.</p>
+      <p><code>JavaScript</code> · <code>Chrome MV3</code> · <code>GitHub API</code></p>
+      <p><a href="https://github.com/Atulkumar5772/CodeBridge">Repository</a> · <a href="https://github.com/Atulkumar5772/CodeBridge/releases/latest">Latest Release (v1.0.0)</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Pulse-Stream</h3>
+      <p align="center">
+        <a href="https://github.com/Atulkumar5772/Pulse-Stream" target="_blank">
+          <img src="assets/pulse-stream-preview.svg" alt="Pulse-Stream preview" width="100%"/>
+        </a>
+      </p>
+      <p><b>Self-hosted 24/7 streaming studio.</b> Runs 24/7 YouTube and RTMP streams with playlist looping, multi-slots & one-command Docker deployment.</p>
+      <p><code>Node.js</code> · <code>Express</code> · <code>FFmpeg</code> · <code>Docker</code></p>
+      <p><a href="https://github.com/Atulkumar5772/Pulse-Stream">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Peer-Tunnel</h3>
+      <p align="center">
+        <a href="https://github.com/Atulkumar5772/Peer-Tunnel" target="_blank">
+          <img src="assets/peertunnel-preview.svg" alt="Peer-Tunnel architecture preview" width="100%"/>
+        </a>
+      </p>
+      <p><b>Encrypted browser-to-browser file transfer.</b> Direct WebRTC DataChannels transfer with end-to-end encryption and zero server byte storage.</p>
+      <p><code>JavaScript</code> · <code>WebRTC</code> · <code>AES-GCM</code></p>
+      <p><a href="https://github.com/Atulkumar5772/Peer-Tunnel">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">E-Voter-Registration-System</h3>
+      <p align="center">
+        <a href="https://atulkumar5772.github.io/E-Voter-Registration-System/" target="_blank">
+          <img src="assets/evoter-preview.jpg" alt="E-Voter-Registration-System preview" width="100%"/>
+        </a>
+      </p>
+      <p><b>Voter registration frontend with OTP verification.</b> Responsive UI with password recovery, dark mode & voter-slip download. <i>(Demo project)</i></p>
+      <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+      <p><a href="https://atulkumar5772.github.io/E-Voter-Registration-System/">Live Demo</a> · <a href="https://github.com/Atulkumar5772/E-Voter-Registration-System">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Image Search App</h3>
+      <p align="center">
+        <a href="https://atulkumar5772.github.io/Image-Search-App/" target="_blank">
+          <img src="assets/imagesearch-preview-1280x720.png" alt="Image Search App preview" width="100%"/>
+        </a>
+      </p>
+      <p><b>Unsplash-powered image search with lightbox.</b> Fast media discovery via Unsplash REST API with lightbox viewer and 1-click download.</p>
+      <p><code>JavaScript</code> · <code>Unsplash API</code> · <code>CSS3</code></p>
+      <p><a href="https://atulkumar5772.github.io/Image-Search-App/">Live Demo</a> · <a href="https://github.com/Atulkumar5772/Image-Search-App">Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -322,6 +269,7 @@
     <img src="https://raw.githubusercontent.com/Atulkumar5772/Atulkumar5772/output/github-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
   </picture>
 </div>
+
 ---
 
 <div align="center">
