@@ -77,7 +77,7 @@ Watches protected directories with `inotify`, keeps an HMAC-SHA256 signed baseli
 
 `C++17` · `Linux` · `inotify` · `openat2` · `OpenSSL` · `systemd`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Phoenix-Linux)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Phoenix-Linux)
 [![Latest Release](https://img.shields.io/badge/Latest_Release_v2.2.0-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Phoenix-Linux/releases/latest)
 
 ---
@@ -95,7 +95,7 @@ Waypoint mission planning, geofencing, a live telemetry engine and an airspace v
 
 `Java` · `Spring Boot` · `MySQL` · `Leaflet`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Garuda-Aero-GCS)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Garuda-Aero-GCS)
 
 ---
 
@@ -112,7 +112,7 @@ Secrets are encrypted client-side with AES-GCM-256 via WebCrypto. The decryption
 
 `Node.js` · `Express` · `WebCrypto` · `AES-GCM-256`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/ZeroTrace-Vault)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/ZeroTrace-Vault)
 
 ---
 
@@ -129,7 +129,7 @@ A seat-booking simulator that avoids overselling under concurrent load using MyS
 
 `Node.js` · `Express` · `MySQL 8` · `InnoDB` · `SSE`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Flash-Seat)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Flash-Seat)
 
 ---
 
@@ -147,7 +147,7 @@ A single-page portfolio with a 3D WebGL hero, projects, experience, resume and c
 `React` · `Three.js` · `WebGL` · `Tailwind CSS`
 
 [![Live Site](https://img.shields.io/badge/Live_Site-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atulkumar5772.github.io/Portfolio/)
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Portfolio)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Portfolio)
 
 ---
 
@@ -166,8 +166,8 @@ A single-page portfolio with a 3D WebGL hero, projects, experience, resume and c
 
 `Kotlin` · `Jetpack Compose` · `Android`
 
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.antigravity.tapcascade)
-[![Showcase Repo](https://img.shields.io/badge/Showcase_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Arrowt-Puzzle)
+[![Google Play](https://img.shields.io/badge/Google_Play-01875F?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.antigravity.tapcascade)
+[![Showcase Repo](https://img.shields.io/badge/Showcase_Repo-8957E5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Arrowt-Puzzle)
 
 ---
 
@@ -184,7 +184,7 @@ Browser extension that syncs accepted LeetCode solutions — code, runtime/memor
 
 `JavaScript` · `Chrome MV3` · `GitHub API`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge)
 [![Latest Release](https://img.shields.io/badge/Latest_Release_v1.0.0-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge/releases/latest)
 
 ---
@@ -202,7 +202,7 @@ Runs 24/7 YouTube and RTMP streams from your own machine with seamless playlist 
 
 `Node.js` · `Express` · `FFmpeg` · `Docker`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Pulse-Stream)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Pulse-Stream)
 
 ---
 
@@ -219,7 +219,7 @@ Transfers files directly between browsers over WebRTC DataChannels. Files are en
 
 `JavaScript` · `WebRTC` · `AES-GCM`
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Peer-Tunnel)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Peer-Tunnel)
 
 ---
 
@@ -237,7 +237,7 @@ Responsive registration UI with OTP verification, password recovery, dark mode a
 `HTML` · `CSS` · `JavaScript`
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atulkumar5772.github.io/E-Voter-Registration-System/)
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/E-Voter-Registration-System)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/E-Voter-Registration-System)
 
 ---
 
@@ -255,7 +255,7 @@ Image search app powered by the Unsplash REST API, with a lightbox viewer and on
 `JavaScript` · `Unsplash API` · `CSS3`
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atulkumar5772.github.io/Image-Search-App/)
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Image-Search-App)
+[![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Image-Search-App)
 
 ---
 
