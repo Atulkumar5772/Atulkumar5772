@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Pulse-Stream - self-hosted 24/7 YouTube and RTMP streaming studio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120b22"/>
+      <stop offset="100%" stop-color="#1f1020"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="25%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="74%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b132c"/>
+      <stop offset="100%" stop-color="#0e0a18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow1)"/>
+  <rect width="1280" height="720" fill="url(#glow2)"/>
+
+  <g font-family="DejaVu Sans, Segoe UI, Arial, sans-serif">
+    <rect x="72" y="70" width="342" height="38" rx="19" fill="#231226" stroke="#ec4899" stroke-opacity="0.5"/>
+    <text x="96" y="95" fill="#f9a8d4" font-size="16" font-weight="700" letter-spacing="1.5">SELF-HOSTED 24/7 STREAMING STUDIO</text>
+
+    <text x="72" y="238" fill="#f8fafc" font-size="84" font-weight="800">Pulse-Stream</text>
+    <text x="76" y="300" fill="#d8cfe5" font-size="25">Run 24/7 YouTube and RTMP live streams from your own</text>
+    <text x="76" y="336" fill="#d8cfe5" font-size="25">machine with seamless FFmpeg looping and multi-slot channels.</text>
+
+    <g font-size="16" font-weight="700">
+      <rect x="76" y="392" width="104" height="36" rx="8" fill="#2a1b35" stroke="#8b5cf6" stroke-opacity="0.5"/>
+      <text x="96" y="415" fill="#e9d5ff">Node.js</text>
+      <rect x="192" y="392" width="112" height="36" rx="8" fill="#2a1b35" stroke="#8b5cf6" stroke-opacity="0.5"/>
+      <text x="212" y="415" fill="#e9d5ff">Express</text>
+      <rect x="316" y="392" width="104" height="36" rx="8" fill="#2a1b35" stroke="#8b5cf6" stroke-opacity="0.5"/>
+      <text x="336" y="415" fill="#e9d5ff">FFmpeg</text>
+      <rect x="432" y="392" width="104" height="36" rx="8" fill="#2a1b35" stroke="#8b5cf6" stroke-opacity="0.5"/>
+      <text x="452" y="415" fill="#e9d5ff">Docker</text>
+    </g>
+
+    <g>
+      <circle cx="76" cy="500" r="5" fill="#ec4899"/>
+      <text x="94" y="506" fill="#b8a8c9" font-size="18">Multi-slot YouTube + RTMP channels</text>
+      <circle cx="76" cy="544" r="5" fill="#ec4899"/>
+      <text x="94" y="550" fill="#b8a8c9" font-size="18">Seamless looping from local playlists</text>
+      <circle cx="76" cy="588" r="5" fill="#ec4899"/>
+      <text x="94" y="594" fill="#b8a8c9" font-size="18">One-command Docker deployment</text>
+    </g>
+  </g>
+
+  <g font-family="DejaVu Sans Mono, Consolas, monospace">
+    <rect x="590" y="124" width="620" height="472" rx="20" fill="url(#card)" stroke="#3b2a4f" stroke-width="1.5"/>
+    <rect x="590" y="124" width="620" height="56" rx="20" fill="#20162f"/>
+    <rect x="590" y="160" width="620" height="20" fill="#20162f"/>
+    <circle cx="624" cy="152" r="7" fill="#ef4444"/>
+    <circle cx="648" cy="152" r="7" fill="#f59e0b"/>
+    <circle cx="672" cy="152" r="7" fill="#22c55e"/>
+    <text x="708" y="159" fill="#c4b5d8" font-size="16">pulse-stream — dashboard</text>
+
+    <rect x="622" y="206" width="556" height="72" rx="12" fill="#120d1e" stroke="#ec4899" stroke-opacity="0.5"/>
+    <circle cx="650" cy="238" r="6" fill="#ef4444"/>
+    <text x="668" y="245" fill="#f8fafc" font-size="18" font-weight="700">Slot 1 · YouTube Live</text>
+    <text x="1122" y="245" fill="#f9a8d4" font-size="16">LIVE</text>
+    <text x="650" y="266" fill="#a78bba" font-size="14">ffmpeg -stream_loop -1 -re -i loop.mp4 · uptime 12:34:56</text>
+
+    <rect x="622" y="294" width="556" height="72" rx="12" fill="#120d1e" stroke="#334155"/>
+    <circle cx="650" cy="326" r="6" fill="#22c55e"/>
+    <text x="668" y="333" fill="#f8fafc" font-size="18" font-weight="700">Slot 2 · RTMP relay</text>
+    <text x="1118" y="333" fill="#86efac" font-size="16">READY</text>
+    <text x="650" y="354" fill="#a78bba" font-size="14">rtmp://localhost/live/pulse · 1080p · 30 fps</text>
+
+    <rect x="622" y="382" width="556" height="72" rx="12" fill="#120d1e" stroke="#334155"/>
+    <circle cx="650" cy="414" r="6" fill="#f59e0b"/>
+    <text x="668" y="421" fill="#f8fafc" font-size="18" font-weight="700">Slot 3 · Scheduled loop</text>
+    <text x="1110" y="421" fill="#fbbf24" font-size="16">STANDBY</text>
+    <text x="650" y="442" fill="#a78bba" font-size="14">starts 18:00 IST · playlist: launch-loop</text>
+
+    <text x="646" y="506" fill="#f9a8d4" font-size="16">$ docker compose up -d</text>
+    <text x="646" y="536" fill="#22c55e" font-size="16">✓ pulse-stream running on :3000</text>
+    <text x="646" y="566" fill="#fbbf24" font-size="16">looping · multi-slot · zero babysitting</text>
+  </g>
+</svg>
