@@ -185,7 +185,7 @@ Browser extension that syncs accepted LeetCode solutions — code, runtime/memor
 `JavaScript` · `Chrome MV3` · `GitHub API`
 
 [![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge)
-[![Latest Release](https://img.shields.io/badge/Latest_Release_v1.0.0-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Latest_Release_v1.1.1-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge/releases/latest)
 
 ---
 
