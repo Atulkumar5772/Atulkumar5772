@@ -1,77 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="CodeBridge - Chrome extension that syncs accepted LeetCode solutions to GitHub">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720" role="img" aria-label="CodeBridge dashboard preview">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1020"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="d-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101f39"/>
+      <stop offset="45%" stop-color="#070c17"/>
+      <stop offset="100%" stop-color="#04060b"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="16%" cy="30%" r="45%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="82%" cy="72%" r="45%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#111a2e"/>
-      <stop offset="100%" stop-color="#0a101d"/>
+    <linearGradient id="d-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
     </linearGradient>
+    <linearGradient id="d-bridge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="d-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="d-grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#38bdf8" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="d-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
   </defs>
 
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <rect width="1280" height="720" fill="url(#glow1)"/>
-  <rect width="1280" height="720" fill="url(#glow2)"/>
+  <rect width="1100" height="720" rx="18" fill="url(#d-bg)"/>
+  <rect width="1100" height="720" rx="18" fill="url(#d-grid)"/>
+  <circle cx="920" cy="40" r="300" fill="url(#d-glow)"/>
+  <rect x="1.5" y="1.5" width="1097" height="717" rx="16.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 
-  <g font-family="DejaVu Sans, Segoe UI, Arial, sans-serif">
-    <rect x="72" y="70" width="320" height="38" rx="19" fill="#1c1917" stroke="#f59e0b" stroke-opacity="0.5"/>
-    <text x="96" y="95" fill="#fbbf24" font-size="16" font-weight="700" letter-spacing="1.5">CHROME EXTENSION · MANIFEST V3</text>
-
-    <text x="72" y="238" fill="#f8fafc" font-size="84" font-weight="800">CodeBridge</text>
-    <text x="76" y="300" fill="#cbd5e1" font-size="25">Sync accepted LeetCode solutions, stats and notes</text>
-    <text x="76" y="336" fill="#cbd5e1" font-size="25">to GitHub without leaving the problem page.</text>
-
-    <g font-size="16" font-weight="700">
-      <rect x="76" y="392" width="112" height="36" rx="8" fill="#1e293b" stroke="#64748b" stroke-opacity="0.5"/>
-      <text x="96" y="415" fill="#e2e8f0">JavaScript</text>
-      <rect x="200" y="392" width="128" height="36" rx="8" fill="#1e293b" stroke="#64748b" stroke-opacity="0.5"/>
-      <text x="220" y="415" fill="#e2e8f0">Chrome MV3</text>
-      <rect x="340" y="392" width="132" height="36" rx="8" fill="#1e293b" stroke="#64748b" stroke-opacity="0.5"/>
-      <text x="360" y="415" fill="#e2e8f0">GitHub API</text>
-    </g>
-
-    <g>
-      <circle cx="76" cy="500" r="5" fill="#22c55e"/>
-      <text x="94" y="506" fill="#94a3b8" font-size="18">Auto-sync accepted solutions</text>
-      <circle cx="76" cy="544" r="5" fill="#22c55e"/>
-      <text x="94" y="550" fill="#94a3b8" font-size="18">Runtime, memory and topic tags</text>
-      <circle cx="76" cy="588" r="5" fill="#22c55e"/>
-      <text x="94" y="594" fill="#94a3b8" font-size="18">Problem README + code in one commit</text>
-    </g>
+  <!-- Header -->
+  <g transform="translate(52 34)">
+    <rect width="40" height="40" rx="11" fill="#0e1b32" stroke="#284468"/>
+    <path d="M10 30 C14 18 26 18 30 30" fill="none" stroke="url(#d-bridge)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M8 32 H32" stroke="url(#d-bridge)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="8" cy="32" r="3.2" fill="#38bdf8"/>
+    <circle cx="32" cy="32" r="3.2" fill="#f87171"/>
+    <text x="52" y="19" font-family="'Segoe UI', Inter, sans-serif" font-size="20" font-weight="800" fill="url(#d-title)" letter-spacing="-0.4">Code<tspan fill="#f87171">Bridge</tspan></text>
+    <text x="52" y="34" font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" fill="#94a3b8">LeetCode → GitHub sync dashboard</text>
+  </g>
+  <g transform="translate(806 44)">
+    <rect width="242" height="34" rx="17" fill="#111c31" stroke="#26364f"/>
+    <circle cx="18" cy="17" r="4" fill="#4ade80"/>
+    <text x="30" y="21" font-family="'Segoe UI', Inter, sans-serif" font-size="11" font-weight="600" fill="#cbd5e1">Connected as Atulkumar5772</text>
   </g>
 
-  <g font-family="DejaVu Sans Mono, Consolas, monospace">
-    <rect x="590" y="124" width="620" height="472" rx="20" fill="url(#card)" stroke="#334155" stroke-width="1.5"/>
-    <rect x="590" y="124" width="620" height="56" rx="20" fill="#151f33"/>
-    <rect x="590" y="160" width="620" height="20" fill="#151f33"/>
-    <circle cx="624" cy="152" r="7" fill="#ef4444"/>
-    <circle cx="648" cy="152" r="7" fill="#f59e0b"/>
-    <circle cx="672" cy="152" r="7" fill="#22c55e"/>
-    <text x="708" y="159" fill="#94a3b8" font-size="16">codebridge — extension popup</text>
+  <!-- Repo bar -->
+  <g filter="url(#d-shadow)">
+    <rect x="52" y="106" width="996" height="78" rx="14" fill="#111c31" fill-opacity="0.88" stroke="#26364f"/>
+  </g>
+  <text x="74" y="130" font-family="'Segoe UI', Inter, sans-serif" font-size="9.5" font-weight="700" fill="#94a3b8" letter-spacing="1.1">LINKED REPOSITORY</text>
+  <text x="74" y="158" font-family="'Segoe UI', Inter, sans-serif" font-size="19" font-weight="700" fill="#7dd3fc">Atulkumar5772/leetcode-solutions</text>
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="850" y="130" width="86" height="30" rx="9" fill="#18253a" stroke="#33475f"/>
+    <text x="893" y="149" fill="#e2e8f0">Refresh stats</text>
+    <rect x="946" y="130" width="86" height="30" rx="9" fill="#2a1418" stroke="#7f2d38"/>
+    <text x="989" y="149" fill="#fecaca">Unlink repo</text>
+  </g>
 
-    <rect x="622" y="206" width="556" height="64" rx="12" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.45"/>
-    <text x="646" y="233" fill="#86efac" font-size="17" font-weight="700">✓ Two Sum — Accepted</text>
-    <text x="646" y="256" fill="#94a3b8" font-size="14">48 ms · 42.1 MB · Array / Hash Table</text>
+  <!-- Stats cards -->
+  <g filter="url(#d-shadow)">
+    <rect x="52" y="204" width="294" height="126" rx="14" fill="#111c31" fill-opacity="0.88" stroke="#26364f"/>
+    <rect x="362" y="204" width="214" height="126" rx="14" fill="#111c31" fill-opacity="0.88" stroke="#26364f"/>
+    <rect x="592" y="204" width="214" height="126" rx="14" fill="#111c31" fill-opacity="0.88" stroke="#26364f"/>
+    <rect x="822" y="204" width="226" height="126" rx="14" fill="#111c31" fill-opacity="0.88" stroke="#26364f"/>
+  </g>
+  <g font-family="'Segoe UI', Inter, sans-serif">
+    <text x="74" y="232" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">PROBLEMS SOLVED</text>
+    <text x="74" y="276" font-size="39" font-weight="800" fill="#38bdf8" letter-spacing="-1.2">128</text>
+    <rect x="74" y="300" width="250" height="8" rx="4" fill="#1c2a40"/>
+    <rect x="74" y="300" width="140" height="8" rx="4" fill="#4ade80"/>
+    <rect x="214" y="300" width="84" height="8" fill="#fbbf24"/>
+    <rect x="298" y="300" width="26" height="8" rx="4" fill="#f87171"/>
 
-    <rect x="622" y="286" width="556" height="64" rx="12" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.45"/>
-    <text x="646" y="313" fill="#86efac" font-size="17" font-weight="700">✓ Longest Substring Without Repeating Characters</text>
-    <text x="646" y="336" fill="#94a3b8" font-size="14">62 ms · 43.4 MB · Sliding Window</text>
+    <text x="384" y="232" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">EASY</text>
+    <text x="384" y="276" font-size="39" font-weight="800" fill="#4ade80" letter-spacing="-1.2">72</text>
 
-    <rect x="622" y="366" width="556" height="64" rx="12" fill="#0f172a" stroke="#334155"/>
-    <text x="646" y="393" fill="#e2e8f0" font-size="17" font-weight="700">Merged Intervals — Accepted</text>
-    <text x="646" y="416" fill="#94a3b8" font-size="14">71 ms · 44.0 MB · Sorting</text>
+    <text x="614" y="232" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">MEDIUM</text>
+    <text x="614" y="276" font-size="39" font-weight="800" fill="#fbbf24" letter-spacing="-1.2">43</text>
 
-    <text x="646" y="486" fill="#38bdf8" font-size="16">$ git push origin main</text>
-    <text x="646" y="516" fill="#22c55e" font-size="16">✓ 3 solutions synced to Atulkumar5772/leetcode-solutions</text>
-    <text x="646" y="546" fill="#fbbf24" font-size="16">README.md  ·  solution.js  ·  stats.json</text>
+    <text x="844" y="232" font-size="10" font-weight="700" fill="#94a3b8" letter-spacing="1">HARD</text>
+    <text x="844" y="276" font-size="39" font-weight="800" fill="#f87171" letter-spacing="-1.2">13</text>
+  </g>
+
+  <!-- Problems card -->
+  <g filter="url(#d-shadow)">
+    <rect x="52" y="350" width="996" height="314" rx="14" fill="#111c31" fill-opacity="0.88" stroke="#26364f"/>
+  </g>
+  <text x="76" y="386" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Synced problems</text>
+  <text x="76" y="406" font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#94a3b8">Problems stored in stats.json and indexed in your repository README.</text>
+
+  <!-- Rows -->
+  <g font-family="'Segoe UI', Inter, sans-serif">
+    <!-- row 1 -->
+    <line x1="76" y1="424" x2="1024" y2="424" stroke="#22314a"/>
+    <text x="76" y="452" font-size="13" font-weight="700" fill="#f8fafc">1. Two Sum</text>
+    <text x="76" y="469" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#64748b">0001-two-sum</text>
+    <rect x="392" y="441" width="46" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="415" y="455" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">Array</text>
+    <rect x="444" y="441" width="74" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="481" y="455" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">Hash Table</text>
+    <rect x="830" y="440" width="52" height="22" rx="11" fill="#102a1c" stroke="#286343"/>
+    <text x="856" y="455" text-anchor="middle" font-size="9.5" font-weight="700" fill="#86efac">Easy</text>
+    <text x="908" y="455" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94a3b8">Python3</text>
+
+    <!-- row 2 -->
+    <line x1="76" y1="488" x2="1024" y2="488" stroke="#22314a"/>
+    <text x="76" y="516" font-size="13" font-weight="700" fill="#f8fafc">2. Add Two Numbers</text>
+    <text x="76" y="533" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#64748b">0002-add-two-numbers</text>
+    <rect x="392" y="505" width="64" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="424" y="519" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">Linked List</text>
+    <rect x="462" y="505" width="46" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="485" y="519" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">Math</text>
+    <rect x="830" y="504" width="60" height="22" rx="11" fill="#2b2210" stroke="#6d5721"/>
+    <text x="860" y="519" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fde68a">Medium</text>
+    <text x="908" y="519" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94a3b8">C++</text>
+
+    <!-- row 3 -->
+    <line x1="76" y1="552" x2="1024" y2="552" stroke="#22314a"/>
+    <text x="76" y="580" font-size="13" font-weight="700" fill="#f8fafc">10. Regular Expression Matching</text>
+    <text x="76" y="597" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#64748b">0010-regex-matching</text>
+    <rect x="392" y="569" width="122" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="453" y="583" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">Dynamic Programming</text>
+    <rect x="520" y="569" width="52" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="546" y="583" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">String</text>
+    <rect x="830" y="568" width="46" height="22" rx="11" fill="#2a1418" stroke="#7f2d38"/>
+    <text x="853" y="583" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fca5a5">Hard</text>
+    <text x="908" y="583" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94a3b8">Java</text>
+
+    <!-- row 4 -->
+    <line x1="76" y1="616" x2="1024" y2="616" stroke="#22314a"/>
+    <text x="76" y="644" font-size="13" font-weight="700" fill="#f8fafc">20. Valid Parentheses</text>
+    <text x="76" y="661" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#64748b">0020-valid-parentheses</text>
+    <rect x="392" y="633" width="52" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="418" y="647" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">String</text>
+    <rect x="450" y="633" width="52" height="20" rx="6" fill="#142238" stroke="#2a3c57"/>
+    <text x="476" y="647" text-anchor="middle" font-size="9.5" font-weight="600" fill="#cbd5e1">Stack</text>
+    <rect x="830" y="632" width="52" height="22" rx="11" fill="#102a1c" stroke="#286343"/>
+    <text x="856" y="647" text-anchor="middle" font-size="9.5" font-weight="700" fill="#86efac">Easy</text>
+    <text x="908" y="647" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#94a3b8">Rust</text>
+  </g>
+
+  <!-- Footer -->
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="10.5" fill="#64748b">
+    <line x1="52" y1="686" x2="1048" y2="686" stroke="#1e293b"/>
+    <text x="54" y="706">Source code · Issues · Security</text>
+    <text x="1046" y="706" text-anchor="end">CodeBridge · local-first browser extension</text>
   </g>
 </svg>

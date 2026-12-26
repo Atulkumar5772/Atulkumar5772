@@ -78,7 +78,7 @@ Watches protected directories with `inotify`, keeps an HMAC-SHA256 signed baseli
 `C++17` · `Linux` · `inotify` · `openat2` · `OpenSSL` · `systemd`
 
 [![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Phoenix-Linux)
-[![Latest Release](https://img.shields.io/badge/Latest_Release_v2.2.0-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Phoenix-Linux/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/Atulkumar5772/Phoenix-Linux?style=for-the-badge&color=238636&logo=github&logoColor=white&label=Release)](https://github.com/Atulkumar5772/Phoenix-Linux/releases/latest)
 
 ---
 
@@ -110,9 +110,10 @@ Waypoint mission planning, geofencing, a live telemetry engine and an airspace v
 
 Secrets are encrypted client-side with AES-GCM-256 via WebCrypto. The decryption key stays in the URL fragment and never reaches the server, and each secret burns after one read.
 
-`Node.js` · `Express` · `WebCrypto` · `AES-GCM-256`
+`Node.js` · `Express` · `WebCrypto` · `AES-GCM-256` · `Docker`
 
 [![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/ZeroTrace-Vault)
+[![Latest Release](https://img.shields.io/github/v/release/Atulkumar5772/ZeroTrace-Vault?style=for-the-badge&color=238636&logo=github&logoColor=white&label=Release)](https://github.com/Atulkumar5772/ZeroTrace-Vault/releases/latest)
 
 ---
 
@@ -162,7 +163,7 @@ A single-page portfolio with a 3D WebGL hero, projects, experience, resume and c
   </a>
 </p>
 
-1,500 levels across 15 sectors, built with Kotlin and Jetpack Compose and playable fully offline. **Source code is private** — the repository is the public showcase, changelog and feedback hub.
+1,500 levels across 15 sectors, built with Kotlin and Jetpack Compose and playable fully offline. **Source code is private** - the repository is the public showcase, changelog and feedback hub.
 
 `Kotlin` · `Jetpack Compose` · `Android`
 
@@ -180,12 +181,12 @@ A single-page portfolio with a 3D WebGL hero, projects, experience, resume and c
   </a>
 </p>
 
-Browser extension that syncs accepted LeetCode solutions — code, runtime/memory stats and a problem README — to GitHub without leaving the problem page.
+Browser extension that syncs accepted LeetCode solutions (code, runtime/memory stats and a problem README) to GitHub without leaving the problem page.
 
-`JavaScript` · `Chrome MV3` · `GitHub API`
+`JavaScript` · `Chrome & Firefox MV3` · `GitHub API`
 
 [![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge)
-[![Latest Release](https://img.shields.io/badge/Latest_Release_v1.1.1-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Atulkumar5772/CodeBridge/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/Atulkumar5772/CodeBridge?style=for-the-badge&color=ef4444&logo=googlechrome&logoColor=white&label=Release)](https://github.com/Atulkumar5772/CodeBridge/releases/latest)
 
 ---
 
@@ -217,9 +218,10 @@ Runs 24/7 YouTube and RTMP streams from your own machine with seamless playlist 
 
 Transfers files directly between browsers over WebRTC DataChannels. Files are encrypted end-to-end and no file bytes are stored on the server.
 
-`JavaScript` · `WebRTC` · `AES-GCM`
+`JavaScript` · `WebRTC` · `AES-GCM-256` · `Docker`
 
 [![Repository](https://img.shields.io/badge/Repository-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atulkumar5772/Peer-Tunnel)
+[![Latest Release](https://img.shields.io/github/v/release/Atulkumar5772/Peer-Tunnel?style=for-the-badge&color=238636&logo=github&logoColor=white&label=Release)](https://github.com/Atulkumar5772/Peer-Tunnel/releases/latest)
 
 ---
 
